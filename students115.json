@@ -4311,6 +4311,16 @@
   },
   {
     "year": "8",
+    "class": "08",
+    "seat": "36",
+    "id": "1140231",
+    "name": "林思旋",
+    "email": "f511140231@dsjh.tyc.edu.tw",
+    "scratch": "f511140231",
+    "learn": "TYCDS1140231"
+  },
+  {
+    "year": "8",
     "class": "09",
     "seat": "02",
     "id": "1140206",
@@ -4718,6 +4728,16 @@
     "email": "f511130261@dsjh.tyc.edu.tw",
     "scratch": "f511130261",
     "learn": "TYCDS1130261"
+  },
+  {
+    "year": "9",
+    "class": "01",
+    "seat": "36",
+    "id": "1130265",
+    "name": "劉嘉喬",
+    "email": "f511130265@dsjh.tyc.edu.tw",
+    "scratch": "f511130265",
+    "learn": "TYCDS1130265"
   },
   {
     "year": "9",
@@ -5418,6 +5438,16 @@
     "email": "f511130264@dsjh.tyc.edu.tw",
     "scratch": "f511130264",
     "learn": "TYCDS1130264"
+  },
+  {
+    "year": "9",
+    "class": "04",
+    "seat": "19",
+    "id": "1130266",
+    "name": "林睿麟",
+    "email": "f511130266@dsjh.tyc.edu.tw",
+    "scratch": "f511130266",
+    "learn": "TYCDS1130266"
   },
   {
     "year": "9",
